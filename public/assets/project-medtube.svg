@@ -1,0 +1,31 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1d1c1c"/>
+  <defs>
+    <radialGradient id="glow2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ac4800" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1d1c1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#glow2)"/>
+
+  <!-- video player mockup -->
+  <rect x="180" y="180" width="440" height="248" rx="12" fill="#272524" stroke="#8a7b68" stroke-width="1.5"/>
+  <rect x="200" y="200" width="400" height="180" rx="6" fill="#141414"/>
+  <polygon points="380,255 380,325 445,290" fill="#d9691a"/>
+
+  <!-- progress bar -->
+  <rect x="200" y="392" width="400" height="4" rx="2" fill="#3a3634"/>
+  <rect x="200" y="392" width="150" height="4" rx="2" fill="#d9691a"/>
+
+  <!-- controls row -->
+  <circle cx="215" cy="410" r="6" fill="#c9b79e"/>
+  <rect x="235" y="406" width="30" height="8" rx="4" fill="#c9b79e"/>
+  <rect x="560" y="406" width="40" height="8" rx="4" fill="#c9b79e"/>
+
+  <g font-family="serif" font-size="30" fill="#f5e7d3" text-anchor="middle">
+    <text x="400" y="120">MedTube</text>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#8a7b68" text-anchor="middle">
+    <text x="400" y="150">Video Streaming Platform</text>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: var(--font-cholleo), "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: var(--font-cholleo), -apple-system, sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Dark theme (default) — matches the reference site's dark mode */
+  --bg: #1d1c1c;
+  --panel: #272524;
+  --line: rgba(245, 231, 211, 0.12);
+  --lineStrong: rgba(245, 231, 211, 0.26);
+  --accent: #ac4800;
+  --accentBright: #d9691a;
+  --text: #f5e7d3;
+  --textDim: #c9b79e;
+  --textFaint: #8a7b68;
+}
+
+/* Light theme — matches the reference site's light mode (cream bg, rust text) */
+html.light {
+  --bg: #f5e7d3;
+  --panel: #ede0c8;
+  --line: rgba(172, 72, 0, 0.15);
+  --lineStrong: rgba(172, 72, 0, 0.32);
+  --accent: #ac4800;
+  --accentBright: #8a3a00;
+  --text: #ac4800;
+  --textDim: #8a5a2e;
+  --textFaint: #a8815f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  transition: background-color 0.4s ease;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

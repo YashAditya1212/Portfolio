@@ -1,0 +1,58 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1d1c1c"/>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ac4800" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1d1c1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <!-- pipeline flow: repo -> jenkins -> sonarqube -> docker -> argocd -> k8s -->
+  <g stroke="#d9691a" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M120,300 L680,300"/>
+  </g>
+  <g stroke="#8a7b68" stroke-width="1" fill="none" stroke-dasharray="4 6" opacity="0.5">
+    <path d="M120,300 L680,300"/>
+  </g>
+
+  <g font-family="monospace" font-size="13" fill="#f5e7d3" text-anchor="middle">
+    <g>
+      <circle cx="120" cy="300" r="34" fill="#272524" stroke="#d9691a" stroke-width="2"/>
+      <text x="120" y="355" fill="#c9b79e">GitHub</text>
+    </g>
+    <g>
+      <circle cx="230" cy="300" r="34" fill="#272524" stroke="#d9691a" stroke-width="2"/>
+      <text x="230" y="355" fill="#c9b79e">Jenkins</text>
+    </g>
+    <g>
+      <circle cx="340" cy="300" r="34" fill="#272524" stroke="#d9691a" stroke-width="2"/>
+      <text x="340" y="355" fill="#c9b79e">Maven</text>
+    </g>
+    <g>
+      <circle cx="450" cy="300" r="34" fill="#272524" stroke="#d9691a" stroke-width="2"/>
+      <text x="450" y="355" fill="#c9b79e">SonarQube</text>
+    </g>
+    <g>
+      <circle cx="560" cy="300" r="34" fill="#272524" stroke="#d9691a" stroke-width="2"/>
+      <text x="560" y="355" fill="#c9b79e">DockerHub</text>
+    </g>
+    <g>
+      <circle cx="670" cy="300" r="34" fill="#272524" stroke="#d9691a" stroke-width="2"/>
+      <text x="670" y="355" fill="#c9b79e">ArgoCD</text>
+    </g>
+  </g>
+
+  <g font-family="serif" font-size="30" fill="#f5e7d3" text-anchor="middle">
+    <text x="400" y="140">GitOps CI/CD Pipeline</text>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#8a7b68" text-anchor="middle">
+    <text x="400" y="170">Kubernetes · Docker · ArgoCD · SonarQube</text>
+  </g>
+
+  <!-- k8s cluster box at bottom -->
+  <rect x="330" y="420" width="140" height="90" rx="10" fill="none" stroke="#d9691a" stroke-width="1.5" stroke-dasharray="3 5"/>
+  <text x="400" y="470" font-family="monospace" font-size="12" fill="#c9b79e" text-anchor="middle">Kubernetes</text>
+  <text x="400" y="488" font-family="monospace" font-size="12" fill="#c9b79e" text-anchor="middle">Cluster</text>
+  <path d="M670,334 L670,420 L400,420" stroke="#8a7b68" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+</svg>

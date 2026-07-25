@@ -1,0 +1,37 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1d1c1c"/>
+  <defs>
+    <radialGradient id="glow3" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ac4800" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1d1c1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#glow3)"/>
+
+  <!-- open book icon -->
+  <g stroke="#d9691a" stroke-width="2.5" fill="none" stroke-linejoin="round">
+    <path d="M400,230 C400,220 380,210 320,210 C300,210 290,215 290,215 L290,370 C290,370 300,365 320,365 C380,365 400,375 400,385"/>
+    <path d="M400,230 C400,220 420,210 480,210 C500,210 510,215 510,215 L510,370 C510,370 500,365 480,365 C420,365 400,375 400,385"/>
+  </g>
+  <g stroke="#8a7b68" stroke-width="1" opacity="0.6">
+    <path d="M310,240 L385,240"/>
+    <path d="M310,265 L385,265"/>
+    <path d="M310,290 L370,290"/>
+    <path d="M415,240 L490,240"/>
+    <path d="M415,265 L490,265"/>
+    <path d="M415,290 L475,290"/>
+  </g>
+
+  <!-- graduation cap above -->
+  <g fill="#f5e7d3">
+    <polygon points="400,130 460,155 400,180 340,155"/>
+    <rect x="396" y="180" width="8" height="30" fill="#f5e7d3"/>
+  </g>
+
+  <g font-family="serif" font-size="30" fill="#f5e7d3" text-anchor="middle">
+    <text x="400" y="440">Flaired</text>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#8a7b68" text-anchor="middle">
+    <text x="400" y="468">Educational Platform</text>
+  </g>
+</svg>
